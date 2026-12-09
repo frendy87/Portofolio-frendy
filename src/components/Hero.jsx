@@ -70,8 +70,8 @@ export default function Hero({ profil, projectCount, experienceCount }) {
             </span>
           </div>
         </motion.div>
-        <aside className="order-3 grid grid-cols-3 gap-3 border-t border-line pt-5 md:grid-cols-1 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-          <div className="md:border-b md:border-line md:pb-5">
+        <aside className="order-3 grid grid-cols-2 gap-x-4 gap-y-4 border-t border-line pt-5 md:grid-cols-1 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+          <div className="col-span-2 border-b border-line pb-4 md:col-span-1 md:border-b md:border-line md:pb-5">
             <p className="font-display text-3xl font-extrabold text-cu sm:text-4xl">
               {profil.gpa}
             </p>
@@ -95,7 +95,7 @@ export default function Hero({ profil, projectCount, experienceCount }) {
               Work roles
             </p>
           </div>
-          <p className="col-span-3 mt-2 flex items-center gap-2 text-xs font-semibold text-mute md:col-span-1 md:border-t md:border-line md:pt-5">
+          <p className="col-span-2 mt-1 flex items-center gap-2 text-xs font-semibold text-mute md:col-span-1 md:border-t md:border-line md:pt-5">
             <span className="h-2 w-2 rounded-full bg-cu" />
             Open to internship opportunities
           </p>
