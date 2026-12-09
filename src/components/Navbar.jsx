@@ -1,16 +1,16 @@
 const menu = [
-  ['Skills', '#skills'],
+  ['Experience', '#experience'],
   ['Projects', '#projects'],
   ['Education', '#education'],
-  ['Experience', '#experience'],
-  ['Leadership', '#leadership'],
+  ['Skills', '#skills'],
   ['Awards', '#awards'],
+  ['Leadership', '#leadership'],
   ['Contact', '#contact'],
 ]
 
 export default function Navbar({ nama }) {
   return (
-    <nav className="sticky top-0 z-20 border-b border-line/80 bg-paper/85 backdrop-blur-xl">
+    <nav className="sticky top-0 z-20 border-b border-line/80 bg-paper/90 backdrop-blur-xl">
       <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
         <a
           href="#home"

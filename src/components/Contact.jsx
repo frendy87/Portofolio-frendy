@@ -2,34 +2,44 @@ export default function Contact({ profil }) {
   return (
     <section
       id="contact"
-      className="mt-16 overflow-hidden rounded-3xl bg-cu px-6 py-10 text-[#10110b] sm:mt-20 sm:px-10 sm:py-14"
+      className="mt-4 grid gap-8 border border-line bg-[radial-gradient(ellipse_at_90%_10%,rgba(237,38,54,0.16),transparent_35%),#100c0d] px-6 py-8 sm:px-10 sm:py-10 md:grid-cols-[1fr_0.8fr] md:items-center"
     >
-      <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#454c20]">
-        Let’s connect
-      </p>
-      <div className="grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
-        <div>
-          <h2 className="max-w-lg font-display text-4xl font-extrabold leading-tight sm:text-5xl">
-            Have a project in mind? Let’s build something meaningful.
-          </h2>
-          <div className="mt-6 flex flex-col items-start gap-2">
-            <a
-              href={`mailto:${profil.email}`}
-              className="inline-flex items-center gap-2 border-b border-[#454c20] pb-1 text-lg font-semibold hover:text-[#454c20]"
-            >
-              {profil.email} <span aria-hidden="true">↗</span>
-            </a>
-            <a
-              href={`tel:${profil.telepon}`}
-              className="text-sm text-[#30351c] hover:text-[#10110b]"
-            >
-              +62 896-8449-4300
-            </a>
-            <p className="text-sm text-[#30351c]">{profil.lokasi}</p>
-          </div>
-        </div>
-        <p className="text-sm font-medium text-[#30351c]">
-          Open to internship opportunities and collaboration.
+      <div>
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-cu">
+          Let’s work together
+        </p>
+        <h2 className="max-w-xl font-display text-3xl font-extrabold leading-tight sm:text-4xl">
+          Ready to contribute to your next engineering team.
+        </h2>
+        <p className="mt-3 max-w-lg text-sm leading-6 text-mute">
+          Open to internship opportunities in electronics, robotics, embedded
+          systems, and automation.
+        </p>
+      </div>
+      <div className="grid gap-3 border-t border-line pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+        <a
+          href={`mailto:${profil.email}`}
+          className="flex items-center gap-3 text-sm font-semibold transition hover:text-cu"
+        >
+          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
+            @
+          </span>
+          {profil.email}
+        </a>
+        <a
+          href={`tel:${profil.telepon}`}
+          className="flex items-center gap-3 text-sm font-semibold transition hover:text-cu"
+        >
+          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
+            +
+          </span>
+          +62 896-8449-4300
+        </a>
+        <p className="flex items-center gap-3 text-sm text-mute">
+          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
+            ↗
+          </span>
+          {profil.lokasi}
         </p>
       </div>
     </section>

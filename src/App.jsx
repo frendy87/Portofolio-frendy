@@ -19,32 +19,39 @@ export default function App() {
     <>
       <Navbar nama={profil.nama} />
       <main className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 sm:pb-20">
-        <Hero profil={profil} />
-        <Skills items={keahlian} />
-        <Projects items={proyek} />
-        <ListSection
-          id="education"
-          judul="Education"
-          eyebrow="Academic background"
-          items={pendidikan}
+        <Hero
+          profil={profil}
+          projectCount={proyek.length}
+          experienceCount={pengalaman.length}
         />
         <ListSection
           id="experience"
           judul="Experience"
-          eyebrow="In practice"
+          eyebrow="Professional background"
           items={pengalaman}
+        />
+        <Projects items={proyek} />
+        <div className="grid gap-10 border-t border-line py-12 sm:py-16 md:grid-cols-2">
+          <ListSection
+            id="education"
+            judul="Education"
+            eyebrow="Academic background"
+            items={pendidikan}
+            compact
+          />
+          <Skills items={keahlian} compact />
+        </div>
+        <ListSection
+          id="awards"
+          judul="Awards & Achievements"
+          eyebrow="Recognition"
+          items={prestasi}
         />
         <ListSection
           id="leadership"
-          judul="Leadership"
-          eyebrow="Beyond the classroom"
+          judul="Leadership & Activities"
+          eyebrow="Teamwork"
           items={organisasi}
-        />
-        <ListSection
-          id="awards"
-          judul="Awards & recognition"
-          eyebrow="Milestones"
-          items={prestasi}
         />
         <Contact profil={profil} />
       </main>
