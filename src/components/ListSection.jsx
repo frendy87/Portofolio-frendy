@@ -17,7 +17,7 @@ export default function ListSection({ id, judul, eyebrow, items }) {
       </Reveal>
       <div className="grid gap-3">
         {items.map((item, index) => (
-          <Reveal key={item.t} delay={index * 0.06}>
+          <Reveal key={`${item.t}-${index}`} delay={index * 0.06}>
             <article className="grid gap-3 border-l-[3px] border-cu bg-white/55 px-5 py-5 sm:grid-cols-[1fr_auto] sm:items-center sm:px-6">
               <div>
                 <h3 className="font-display text-xl font-bold">{item.t}</h3>

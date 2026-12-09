@@ -18,38 +18,38 @@ export default function App() {
   return (
     <>
       <Navbar nama={profil.nama} />
-      <main className="mx-auto max-w-6xl px-5 pb-16 sm:px-8 sm:pb-20">
+      <main className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 sm:pb-20">
         <Hero profil={profil} />
         <Skills items={keahlian} />
         <Projects items={proyek} />
         <ListSection
-          id="pendidikan"
-          judul="Pendidikan"
-          eyebrow="Latar belakang"
+          id="education"
+          judul="Education"
+          eyebrow="Academic background"
           items={pendidikan}
         />
         <ListSection
-          id="pengalaman"
-          judul="Pengalaman kerja"
-          eyebrow="Di lapangan"
+          id="experience"
+          judul="Experience"
+          eyebrow="In practice"
           items={pengalaman}
         />
         <ListSection
-          id="organisasi"
-          judul="Organisasi"
-          eyebrow="Pengalaman"
+          id="leadership"
+          judul="Leadership"
+          eyebrow="Beyond the classroom"
           items={organisasi}
         />
         <ListSection
-          id="prestasi"
-          judul="Prestasi"
-          eyebrow="Pencapaian"
+          id="awards"
+          judul="Awards & recognition"
+          eyebrow="Milestones"
           items={prestasi}
         />
         <Contact profil={profil} />
       </main>
       <footer className="border-t border-line px-5 py-6 text-center text-xs text-mute sm:px-8 sm:text-sm">
-        © {new Date().getFullYear()} {profil.nama} · {profil.jurusan},{' '}
+        © {new Date().getFullYear()} {profil.nama} · {profil.jurusan} at{' '}
         {profil.kampus}
       </footer>
     </>

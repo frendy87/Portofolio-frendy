@@ -1,28 +1,28 @@
-# Portofolio Frendy
+# Frendy Portfolio
 
-Portofolio responsif menggunakan React, Vite, Tailwind CSS, dan Framer Motion.
+A responsive portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
-## Menjalankan secara lokal
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Buka alamat lokal yang ditampilkan Vite di terminal. Untuk membuat build produksi,
-jalankan `npm run build`.
+Open the local address printed by Vite. To create a production build, run
+`npm run build`.
 
-## Mengubah isi
+## Update the portfolio
 
-Edit data portofolio pada `src/data.js`. Foto profil Frendy tersimpan di
+Edit the portfolio content in `src/data.js`. Frendy's profile photo is stored at
 `public/foto/frendy.jpeg`.
 
-### Menambahkan foto proyek
+### Add project photos
 
-Simpan foto proyek di folder `public/foto/proyek/`. Proyek sudah memakai nama file
-berikut; jika foto belum ada, kartu menampilkan placeholder secara otomatis.
+Place project photos in `public/foto/proyek/`. The project cards already use the
+filenames below and display a placeholder if a photo is missing.
 
-| Proyek | Nama file |
+| Project | Filename |
 | --- | --- |
 | 1/10 Scale RC Drift Car Engineering | `rc-drift-car.jpg` |
 | Spectra-Navi | `spectra-navi.jpg` |
@@ -31,27 +31,25 @@ berikut; jika foto belum ada, kartu menampilkan placeholder secara otomatis.
 | BLDC Motor Controller | `bldc-motor-controller.jpg` |
 | GPS Tracker | `gps-tracker.jpg` |
 
-Format yang disarankan JPG/JPEG atau WebP. PNG juga bisa digunakan. Agar langsung
-cocok dengan pengaturan proyek, beri nama file seperti tabel dan gunakan ekstensi
-`.jpg`. Jika memakai format lain, ubah ekstensi pada properti `img` proyek yang
-sesuai di `src/data.js`. Gunakan foto milikmu sendiri, sebaiknya orientasi landscape
-dengan rasio sekitar 16:9.
+JPG/JPEG or WebP is recommended. PNG is also supported. For the default setup,
+use the filenames above with the `.jpg` extension. If you use another format,
+update the corresponding `img` value in `src/data.js`. Use your own landscape
+photos, ideally with an aspect ratio close to 16:9.
 
-Contoh path file: `public/foto/proyek/rc-drift-car.jpg`. Di browser, path tersebut
-dipanggil sebagai `/foto/proyek/rc-drift-car.jpg`. Jangan taruh foto di `src/` atau
-menggunakan path komputer lokal.
+Example file path: `public/foto/proyek/rc-drift-car.jpg`. In the browser, it is
+served from `/foto/proyek/rc-drift-car.jpg`. Do not put photos in `src/` or use
+local computer paths.
 
-Edit teks proyek di `src/data.js` dan ganti data contoh dengan hasil, foto, serta
-tautan yang memang bisa dibagikan. Folder Google Drive yang dibagikan bisa dipakai
-untuk mengambil foto; untuk mengaksesnya tanpa login, ubah akses berbagi menjadi
-“Siapa saja yang memiliki link”.
+Update project descriptions in `src/data.js` and use results, photos, and links
+that you are able to share publicly.
 
-## Extension VS Code
+## VS Code extensions
 
-Extension rekomendasi ada di `.vscode/extensions.json`. Buka bagian Extensions di
-VS Code untuk memasang Tailwind CSS IntelliSense, Prettier, dan React snippets.
+Recommended extensions are listed in `.vscode/extensions.json`. Open the
+Extensions view in VS Code to install Tailwind CSS IntelliSense, Prettier, and
+React snippets.
 
-## Deploy ke Vercel
+## Deploy to Vercel
 
-Push repositori ini ke GitHub, impor repositori melalui Vercel, lalu gunakan
-`npm run build` sebagai Build Command dan `dist` sebagai Output Directory.
+Push the repository to GitHub and import it into Vercel. Use `npm run build` as
+the Build Command and `dist` as the Output Directory.

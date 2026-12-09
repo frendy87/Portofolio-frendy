@@ -1,21 +1,21 @@
 const menu = [
-  ['Keahlian', '#keahlian'],
-  ['Proyek', '#proyek'],
-  ['Pendidikan', '#pendidikan'],
-  ['Pengalaman', '#pengalaman'],
-  ['Organisasi', '#organisasi'],
-  ['Prestasi', '#prestasi'],
-  ['Kontak', '#kontak'],
+  ['Skills', '#skills'],
+  ['Projects', '#projects'],
+  ['Education', '#education'],
+  ['Experience', '#experience'],
+  ['Leadership', '#leadership'],
+  ['Awards', '#awards'],
+  ['Contact', '#contact'],
 ]
 
 export default function Navbar({ nama }) {
   return (
-    <nav className="sticky top-0 z-20 border-b border-line/80 bg-paper/90 backdrop-blur-md">
-      <div className="mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-5 px-5 sm:px-8">
+    <nav className="sticky top-0 z-20 border-b border-line/80 bg-paper/85 backdrop-blur-xl">
+      <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
         <a
-          href="#beranda"
+          href="#home"
           className="shrink-0 font-display text-2xl font-extrabold tracking-tight"
-          aria-label={`${nama}, ke beranda`}
+          aria-label={`${nama}, home`}
         >
           {nama.split(' ').pop()}<span className="text-cu">.</span>
         </a>
