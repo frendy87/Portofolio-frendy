@@ -23,7 +23,7 @@ export default function Hero({ profil, projectCount, experienceCount }) {
           className="mb-8 inline-flex items-center gap-2 border border-line bg-[#100b0c] px-3 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-mute sm:text-xs"
         >
           <span className="h-2 w-2 rounded-full bg-cu" />
-          Robotics · Embedded Systems
+          Robotics · Embedded Systems · Automation · Medical Electronics
         </p>
         <p className="mb-2 font-display text-xl italic text-cu sm:text-2xl">
           Hello, I’m
