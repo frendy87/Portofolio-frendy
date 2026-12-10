@@ -98,9 +98,14 @@ export const proyek = [
 ]
 
 export const organisasi = [
+   {
+    t: 'KRAI Division Research and Development· Polines Robotics Evolution',
+    w: 'August 2025 – July 2026 · Semarang State Polytechnic',
+    d: 'Worked on the KRAI robot chassis, conveyor and ball-launching systems, and pneumatic and electrical connections.',
+  },
   {
     t: 'KRAI Division Lead · Polines Robotics Evolution',
-    w: 'July 2024 – July 2025 · Semarang State Polytechnic',
+    w: 'August 2024 – July 2025 · Semarang State Polytechnic',
     d: 'Led 16 mechanical and electrical team members in designing a national competition robot. Coordinated weekly research, tracked development milestones, and helped resolve technical challenges through team collaboration.',
   },
   {
