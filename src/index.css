@@ -19,7 +19,7 @@ html {
 body {
   margin: 0;
   background:
-    radial-gradient(ellipse at 74% 8%, rgb(237 38 54 / 10%), transparent 30rem),
+    radial-gradient(ellipse at 74% 8%, rgb(237 38 54 / 9%), transparent 30rem),
     var(--color-paper);
   color: var(--color-ink);
   font-family: "IBM Plex Sans", system-ui, sans-serif;
@@ -47,4 +47,69 @@ body {
 
 .nav-links::-webkit-scrollbar {
   display: none;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgb(237 38 54 / 5%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(237 38 54 / 5%) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: center;
+}
+
+.hero-grid::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background: linear-gradient(90deg, var(--color-paper) 0%, transparent 30%, transparent 70%, var(--color-paper) 100%);
+}
+
+.hero-title {
+  text-wrap: balance;
+}
+
+.hero-orb {
+  position: absolute;
+  z-index: -1;
+  border-radius: 9999px;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.hero-orb-one {
+  top: 8%;
+  right: 5%;
+  width: clamp(12rem, 28vw, 28rem);
+  height: clamp(12rem, 28vw, 28rem);
+  background: radial-gradient(circle at 35% 35%, rgb(237 38 54 / 22%), rgb(237 38 54 / 3%) 62%, transparent 70%);
+}
+
+.hero-orb-two {
+  bottom: -20%;
+  left: -10%;
+  width: clamp(18rem, 40vw, 42rem);
+  height: clamp(18rem, 40vw, 42rem);
+  border: 1px solid rgb(237 38 54 / 16%);
+  box-shadow:
+    0 0 0 42px rgb(237 38 54 / 3%),
+    0 0 0 84px rgb(237 38 54 / 2%);
+}
+
+.project-card {
+  box-shadow: 0 24px 80px rgb(0 0 0 / 18%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

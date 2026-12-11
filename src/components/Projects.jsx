@@ -18,15 +18,15 @@ export default function Projects({ items }) {
           </p>
         </div>
       </Reveal>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 lg:grid-cols-2">
         {items.map((project, index) => (
           <Reveal key={project.t} delay={index * 0.05}>
-            <article className="group h-full overflow-hidden border border-line bg-[#100c0d] transition-colors hover:border-cu/70">
+            <article className="project-card group h-full overflow-hidden border border-line bg-[#100c0d] transition-colors hover:border-cu/70">
               {project.img ? (
                 <img
                   src={project.img}
                   alt={`Project image: ${project.t}`}
-                  className="aspect-[1.7] w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                  className="aspect-[16/9] w-full object-cover transition duration-700 group-hover:scale-[1.04]"
                   onError={(event) => {
                     event.currentTarget.hidden = true
                     event.currentTarget.nextElementSibling.hidden = false
@@ -35,7 +35,7 @@ export default function Projects({ items }) {
               ) : null}
               <div
                 hidden={Boolean(project.img)}
-                className="relative flex aspect-[1.7] items-center justify-center overflow-hidden bg-[#170b0d]"
+                className="relative flex aspect-[16/9] items-center justify-center overflow-hidden bg-[#170b0d]"
               >
                 <div className="absolute -right-10 -top-20 h-56 w-56 rounded-full border-[26px] border-[#3b1016]" />
                 <span className="relative font-display text-6xl font-extrabold text-cu/80">
@@ -45,14 +45,14 @@ export default function Projects({ items }) {
                   PROJECT VISUAL · {project.t}
                 </span>
               </div>
-              <div className="p-5">
+              <div className="p-6">
                 <p className="mb-2 text-[10px] font-bold tracking-[0.18em] text-cu">
                   {project.label}
                 </p>
                 <h3 className="font-display text-xl font-bold leading-tight sm:text-2xl">
                   {project.t}
                 </h3>
-                <p className="mb-3 mt-2 text-xs font-semibold leading-5 text-mute">
+                <p className="mb-3 mt-2 text-xs font-semibold leading-5 text-cu">
                   {project.m}
                 </p>
                 <p className="text-sm leading-6 text-mute">{project.d}</p>

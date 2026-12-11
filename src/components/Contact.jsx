@@ -2,7 +2,7 @@ export default function Contact({ profil }) {
   return (
     <section
       id="contact"
-      className="mt-4 grid gap-8 border border-line bg-[radial-gradient(ellipse_at_90%_10%,rgba(237,38,54,0.16),transparent_35%),#100c0d] px-6 py-8 sm:px-10 sm:py-10 md:grid-cols-[1fr_0.8fr] md:items-center"
+      className="mt-4 grid gap-8 border border-line bg-[radial-gradient(ellipse_at_90%_10%,rgba(237,38,54,0.16),transparent_35%),#100c0d] px-6 py-10 sm:px-10 sm:py-12 md:grid-cols-[1fr_0.8fr] md:items-center"
     >
       <div>
         <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-cu">
@@ -17,6 +17,14 @@ export default function Contact({ profil }) {
         </p>
       </div>
       <div className="grid gap-3 border-t border-line pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+        <a
+          href={profil.cv}
+          download
+          className="flex items-center justify-between gap-3 border border-cu bg-cu px-4 py-3 text-sm font-bold text-white transition hover:bg-[#ff4050]"
+        >
+          Download Curriculum Vitae
+          <span aria-hidden="true">↓</span>
+        </a>
         <a
           href={`mailto:${profil.email}`}
           className="flex items-center gap-3 text-sm font-semibold transition hover:text-cu"

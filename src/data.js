@@ -2,6 +2,7 @@ export const profil = {
   nama: 'Muhammad Rizha Afrendy',
   inisial: 'MRA',
   foto: '/foto/frendy.jpeg',
+  cv: '/cv.pdf',
   judul: 'Applied Electronics Engineering Student',
   gpa: '3.38/4.00',
   deskripsi:

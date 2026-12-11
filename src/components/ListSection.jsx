@@ -27,7 +27,7 @@ export default function ListSection({
       <div className="grid gap-3">
         {items.map((item, index) => (
           <Reveal key={`${item.t}-${index}`} delay={index * 0.06}>
-            <article className="border border-line border-l-[3px] border-l-cu bg-[#100c0d] px-4 py-4 sm:px-5">
+            <article className="border border-line bg-[#100c0d] px-5 py-5 transition-colors hover:border-cu/60 sm:px-7">
               <div>
                 <h3 className="font-display text-lg font-bold sm:text-xl">
                   {item.t}
@@ -39,7 +39,7 @@ export default function ListSection({
                   {item.d}
                 </p>
               </div>
-              <span className="mt-3 block font-display text-xs font-bold tracking-[0.16em] text-[#694147]">
+              <span className="mt-4 block font-display text-xs font-bold tracking-[0.16em] text-[#694147]">
                 {String(index + 1).padStart(2, '0')}
               </span>
             </article>
