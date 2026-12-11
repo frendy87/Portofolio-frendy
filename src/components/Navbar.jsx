@@ -8,7 +8,7 @@ const menu = [
 export default function Navbar({ nama }) {
   return (
     <nav className="sticky top-0 z-20 border-b border-line/80 bg-paper/90 backdrop-blur-xl">
-      <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
+      <div className="mx-auto flex h-17 max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
         <a
           href="#home"
           className="shrink-0 font-display text-lg font-extrabold tracking-tight sm:text-xl"
