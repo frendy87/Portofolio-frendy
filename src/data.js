@@ -1,6 +1,7 @@
 export const profil = {
   nama: 'Muhammad Rizha Afrendy',
   foto: '/foto/portrait.webp',
+  fotoBesar: '/foto/portrait-besar.webp',
   cv: '/cv.pdf',
   judul: 'Electronics Engineering Technology Student',
   gpa: '3.38',

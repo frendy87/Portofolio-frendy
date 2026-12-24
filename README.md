@@ -21,9 +21,11 @@ that file to update it.
 
 ### Hero photo
 
-`public/foto/portrait.webp` is a dark cut-out made from `public/foto/frendy.jpeg`,
-with a transparent background. To change it, use another transparent WebP or PNG
-of the same proportions (972 x 1320) with the head near the top.
+The hero portrait is a dark cut-out with a transparent background, saved in two
+sizes: `public/foto/portrait.webp` (972 x 1320) and
+`public/foto/portrait-besar.webp` (1458 x 1980) for high-density screens. To
+change it, replace both files with images of the same sizes and the head near
+the top.
 
 ### Add project photos
 

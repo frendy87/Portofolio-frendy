@@ -9,6 +9,8 @@ export default function Hero({ profil, angka }) {
       <Word />
       <img
         src={profil.foto}
+        srcSet={`${profil.foto} 972w, ${profil.fotoBesar} 1458w`}
+        sizes="(min-width: 1024px) 41rem, 97vw"
         width="972"
         height="1320"
         alt={`Portrait of ${profil.nama}, arms crossed, wearing the Semarang State Polytechnic blazer`}
