@@ -1,54 +1,36 @@
 export default function Contact({ profil }) {
   return (
-    <section
-      id="contact"
-      className="mt-4 grid gap-8 border border-line bg-[radial-gradient(ellipse_at_90%_10%,rgba(237,38,54,0.16),transparent_35%),#100c0d] px-6 py-10 sm:px-10 sm:py-12 md:grid-cols-[1fr_0.8fr] md:items-center"
-    >
-      <div>
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-cu">
-          Let’s work together
-        </p>
-        <h2 className="max-w-xl font-display text-3xl font-extrabold leading-tight sm:text-4xl">
+    <section id="contact" className="contact-wall">
+      <div className="wrap pb-14 pt-[clamp(4.5rem,9vw,8rem)]">
+        <h2 className="title title-lg max-w-[56rem]">
           Ready to contribute to your next engineering team.
         </h2>
-        <p className="mt-3 max-w-lg text-sm leading-6 text-mute">
+        <p className="mt-6 max-w-[34rem] text-lg">
           Open to internship opportunities in electronics, robotics, embedded
           systems, and automation.
         </p>
-      </div>
-      <div className="grid gap-3 border-t border-line pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-        <a
-          href={profil.cv}
-          download
-          className="flex items-center justify-between gap-3 border border-cu bg-cu px-4 py-3 text-sm font-bold text-white transition hover:bg-[#ff4050]"
-        >
-          Download Curriculum Vitae
-          <span aria-hidden="true">↓</span>
-        </a>
         <a
           href={`mailto:${profil.email}`}
-          className="flex items-center gap-3 text-sm font-semibold transition hover:text-cu"
+          className="subtitle mt-12 inline-block break-all text-[clamp(1.5rem,5vw,3.5rem)] underline decoration-[0.08em] underline-offset-[0.18em] hover:decoration-gold lg:mt-16"
         >
-          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
-            @
-          </span>
           {profil.email}
         </a>
-        <a
-          href={`tel:${profil.telepon}`}
-          className="flex items-center gap-3 text-sm font-semibold transition hover:text-cu"
-        >
-          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
-            +
-          </span>
-          +62 896-8449-4300
-        </a>
-        <p className="flex items-center gap-3 text-sm text-mute">
-          <span className="flex h-9 w-9 items-center justify-center border border-line text-cu">
-            ↗
-          </span>
-          {profil.lokasi}
-        </p>
+        <div className="mt-14 flex flex-wrap items-center gap-x-10 gap-y-4 text-lg lg:mt-24">
+          <a
+            href={profil.cv}
+            download
+            className="btn bg-bone text-base text-ink hover:bg-ink hover:text-bone"
+          >
+            Download CV
+          </a>
+          <a
+            href={`tel:${profil.telepon.replace(/[^+\d]/g, '')}`}
+            className="flex min-h-11 items-center font-semibold underline-offset-4 hover:underline"
+          >
+            {profil.telepon}
+          </a>
+          <p>{profil.lokasi}</p>
+        </div>
       </div>
     </section>
   )

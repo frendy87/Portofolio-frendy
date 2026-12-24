@@ -14,13 +14,23 @@ Open the local address printed by Vite. To create a production build, run
 
 ## Update the portfolio
 
-Edit the portfolio content in `src/data.js`. Frendy's profile photo is stored at
-`public/foto/frendy.jpeg`.
+Edit the portfolio content in `src/data.js`.
+
+Put the CV at `public/cv.pdf`. The two "Download CV" buttons link to it.
+
+### Hero photo
+
+The hero uses edited versions of `public/foto/frendy.jpeg` with the wall painted
+red: `hero-wide.webp` on desktop and `hero-tall.webp` on phones and tablets.
+`wall.webp` is the same wall without the figure, used behind the contact section.
+To change the portrait, replace both hero files and keep the figure in the same
+position, because the name is laid out around it.
 
 ### Add project photos
 
 Place project photos in `public/foto/proyek/`. The project cards already use the
-filenames below and display a placeholder if a photo is missing.
+filenames below. Until a photo exists, the card shows the illustration from
+`src/components/art/`; once the file is there, the photo replaces it.
 
 | Project | Filename |
 | --- | --- |
