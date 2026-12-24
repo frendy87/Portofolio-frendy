@@ -3,7 +3,7 @@ export const profil = {
   fotoLebar: '/foto/hero-wide.webp',
   fotoTinggi: '/foto/hero-tall.webp',
   cv: '/cv.pdf',
-  judul: 'Applied Electronics Engineering Student',
+  judul: 'Electronics Engineering Technology Student',
   gpa: '3.38',
   gpaMaks: '4.00',
   deskripsi:
@@ -13,7 +13,7 @@ export const profil = {
   linkedin: 'https://www.linkedin.com/in/m-rizha-afrendy-091172283',
   lokasi: 'Kendal, Central Java, Indonesia',
   kampus: 'Semarang State Polytechnic',
-  jurusan: 'Applied Electronics Engineering',
+  jurusan: 'Electronics Engineering Technology',
 }
 
 export const keahlian = [
@@ -90,7 +90,7 @@ export const proyek = [
 
 export const organisasi = [
   {
-    t: 'KRAI Mechanical & Electrical Team Member',
+    t: 'KRAI Division Member',
     w: 'December 2023 – July 2024',
     bulan: 8,
     d: 'Worked on the KRAI robot chassis, conveyor and ball-launching systems, and pneumatic and electrical connections.',
@@ -150,17 +150,17 @@ export const prestasi = [
 export const pendidikan = [
   {
     t: 'Semarang State Polytechnic',
-    org: 'Applied Electronics Engineering',
+    org: 'Applied Bachelor in Electronics Engineering Technology (S.Tr. Teknologi Rekayasa Elektronika)',
     w: 'September 2023 – Present',
   },
 ]
 
 export const pengalaman = [
   {
-    t: 'Mechanical Engineering',
+    t: 'Manufacturing Technician',
     org: 'Crevotech',
-    w: 'November 2024 – Present',
-    d: 'Designed a 4-axis robotic arm trainer with a conveyor and object-detection sensors; developed an encoder-based linear pendulum system; and modeled an ultrasonic cleaning device in 3D.',
+    w: 'October 2024 – Present',
+    d: 'Technician and owner of Crevotech, a service provider for manufacturing automation equipment, PLCs, microcontrollers, electrical installations, IoT, and robotics. Designed a 4-axis robotic arm trainer with a conveyor and object-detection sensors; developed an encoder-based linear pendulum system; and modeled an ultrasonic cleaning device in 3D.',
   },
   {
     t: 'Quality Control Intern',

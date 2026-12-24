@@ -26,8 +26,8 @@ export default function Experience({ items, organisasi }) {
         <div id="leadership" className="mt-14 lg:mt-20">
           <h2 className="title title-lg">Leadership</h2>
           <p className="mt-4 max-w-[40rem] text-lg">
-            Three seasons in the KRAI division of Polines Robotics Evolution,
-            Semarang State Polytechnic.
+            Three seasons in the KRAI division of Polines Robotic Evolution
+            (POLIREVO), Semarang State Polytechnic.
           </p>
           {/* Lebar kolom mengikuti lama tiap masa jabatan (bulan). */}
           <ol
