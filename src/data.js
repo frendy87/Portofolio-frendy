@@ -10,6 +10,7 @@ export const profil = {
     'Electronics engineering student with hands-on experience in robotics, embedded systems, industrial automation, and 3D mechanical design. Skilled in developing prototypes, supporting technical teams, and solving practical engineering problems.',
   email: 'frendynesc@gmail.com',
   telepon: '+62 896-8449-4300',
+  linkedin: 'https://www.linkedin.com/in/m-rizha-afrendy-091172283',
   lokasi: 'Kendal, Central Java, Indonesia',
   kampus: 'Semarang State Polytechnic',
   jurusan: 'Applied Electronics Engineering',

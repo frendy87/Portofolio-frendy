@@ -16,7 +16,8 @@ Open the local address printed by Vite. To create a production build, run
 
 Edit the portfolio content in `src/data.js`.
 
-Put the CV at `public/cv.pdf`. The two "Download CV" buttons link to it.
+The CV is `public/cv.pdf`, linked from the two "Download CV" buttons. Replace
+that file to update it.
 
 ### Hero photo
 

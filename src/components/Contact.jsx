@@ -18,10 +18,18 @@ export default function Contact({ profil }) {
         <div className="mt-14 flex flex-wrap items-center gap-x-10 gap-y-4 text-lg lg:mt-24">
           <a
             href={profil.cv}
-            download
+            download={`CV ${profil.nama}.pdf`}
             className="btn bg-bone text-base text-ink hover:bg-ink hover:text-bone"
           >
             Download CV
+          </a>
+          <a
+            href={profil.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="flex min-h-11 items-center font-semibold underline-offset-4 hover:underline"
+          >
+            LinkedIn
           </a>
           <a
             href={`tel:${profil.telepon.replace(/[^+\d]/g, '')}`}

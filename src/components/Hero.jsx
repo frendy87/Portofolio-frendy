@@ -30,7 +30,7 @@ export default function Hero({ profil }) {
             </a>
             <a
               href={profil.cv}
-              download
+              download={`CV ${profil.nama}.pdf`}
               className="btn bg-ink text-bone hover:bg-bone hover:text-ink"
             >
               Download CV
