@@ -12,12 +12,12 @@ const ilustrasi = {
 }
 
 // Ilustrasi tampil dulu; begitu foto proyek tersedia di public/foto/proyek, foto menggantikannya.
-function Media({ project, className }) {
+function Media({ project }) {
   const [adaFoto, setAdaFoto] = useState(false)
   const Art = ilustrasi[project.ilustrasi]
 
   return (
-    <div className={`relative overflow-hidden ${className}`}>
+    <div className="bingkai">
       {Art && !adaFoto ? <Art /> : null}
       {project.img ? (
         <img
@@ -34,49 +34,27 @@ function Media({ project, className }) {
 }
 
 export default function Projects({ items }) {
-  const [utama, ...lainnya] = items
-
   return (
-    <section id="projects" className="band bg-ink">
-      <div className="wrap">
-        <h2 className="title title-lg">Projects</h2>
-
-        <article className="mt-10 lg:mt-14">
-          <Media
-            project={utama}
-            className="aspect-[4/5] bg-concrete sm:aspect-[15/8]"
-          />
-          <div className="mt-6 grid gap-x-16 gap-y-3 lg:grid-cols-2">
-            <h3 className="subtitle text-[clamp(1.75rem,3.4vw,2.75rem)]">
-              {utama.t}
-            </h3>
-            <div>
-              <p className="max-w-[38rem] lg:text-lg lg:leading-relaxed">
-                {utama.d}
-              </p>
-              <p className="mt-3 text-[0.9375rem] text-ash">{utama.m}</p>
-            </div>
-          </div>
-        </article>
-
-        <div className="mt-16 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-24 lg:grid-cols-6 lg:gap-y-20">
-          {lainnya.map((project, index) => (
-            <article
-              key={project.t}
-              className={`${index < 2 ? 'lg:col-span-3' : 'lg:col-span-2'} ${
-                index === lainnya.length - 1 ? 'sm:max-lg:col-span-2' : ''
-              }`}
-            >
-              <Media project={project} className="aspect-[8/5]" />
-              <h3
-                className={`subtitle mt-5 ${
-                  index < 2 ? 'text-[1.75rem]' : 'text-[1.375rem]'
-                }`}
-              >
-                {project.t}
-              </h3>
-              <p className="mt-2 max-w-[36rem]">{project.d}</p>
-              <p className="mt-2 text-[0.9375rem] text-ash">{project.m}</p>
+    <section id="projects" className="band">
+      <div className="wrap py-12 lg:py-16">
+        <div className="flex items-center gap-6">
+          <h2 className="judul">Selected projects</h2>
+          <span className="h-px flex-1 bg-abu" />
+        </div>
+        <div className="mt-8 grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((project, index) => (
+            <article key={project.t}>
+              <Media project={project} />
+              <div className="mt-5 grid grid-cols-[3rem_minmax(0,1fr)] gap-x-3">
+                <p className="tall text-[2.75rem] text-terang" aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </p>
+                <div>
+                  <h3 className="font-semibold uppercase leading-snug">{project.t}</h3>
+                  <p className="caps mt-1 text-ash">{project.m}</p>
+                  <p className="mt-3 text-[0.9375rem] text-bone/85">{project.d}</p>
+                </div>
+              </div>
             </article>
           ))}
         </div>

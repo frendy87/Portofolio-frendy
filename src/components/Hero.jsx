@@ -1,52 +1,78 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import Icon, { Bintang } from './Icon.jsx'
+import Word from './Word.jsx'
 
-export default function Hero({ profil }) {
-  const diam = useReducedMotion()
-  const masuk = (delay) => ({
-    initial: diam ? false : { opacity: 0, y: 28 },
-    animate: { opacity: 1, y: 0 },
-    transition: { duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] },
-  })
+export default function Hero({ profil, angka }) {
+  const [depan, ...belakang] = profil.nama.split(' ')
 
   return (
     <section id="home" className="hero">
-      <div className="wrap relative flex h-full flex-col pt-24 lg:justify-center lg:pb-10 lg:pt-16">
-        <h1 className="title hero-name">
-          {profil.nama.split(' ').map((kata, index) => (
-            <motion.span key={kata} className="block" {...masuk(index * 0.09)}>
-              {kata}{' '}
-            </motion.span>
-          ))}
-        </h1>
-        <motion.div className="mt-7 max-w-[35rem] lg:mt-9" {...masuk(0.3)}>
-          <p className="subtitle text-xl sm:text-2xl">{profil.judul}</p>
-          <p className="mt-3">{profil.deskripsi}</p>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <a
-              href="#projects"
-              className="btn bg-bone text-ink hover:bg-ink hover:text-bone"
-            >
-              See projects
-            </a>
+      <Word />
+      <img
+        src={profil.foto}
+        width="972"
+        height="1320"
+        alt={`Portrait of ${profil.nama}, arms crossed, wearing the Semarang State Polytechnic blazer`}
+        className="hero-foto"
+        fetchPriority="high"
+      />
+      <div className="wrap hero-isi">
+        <div className="lg:w-[clamp(17rem,27vw,25rem)]">
+          <p className="font-tangan text-[clamp(2.75rem,4vw,3.75rem)] leading-none" aria-hidden="true">
+            Hello, I’m
+          </p>
+          <h1 className="tall hero-nama mt-1 whitespace-nowrap">
+            {depan}
+            <br />
+            {belakang.join(' ')}
+          </h1>
+          <p className="subjudul mt-4 text-lg leading-tight lg:text-xl">
+            {profil.judul}
+          </p>
+          <p className="mt-3 max-w-[36rem] text-ash lg:text-[0.9375rem]">
+            {profil.deskripsi}
+          </p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-7 gap-y-3">
             <a
               href={profil.cv}
               download={`CV ${profil.nama}.pdf`}
-              className="btn bg-ink text-bone hover:bg-bone hover:text-ink"
+              className="tautan caps flex items-center gap-3 font-semibold"
             >
+              <span className="bulat">
+                <Icon nama="unduh" />
+              </span>
               Download CV
             </a>
+            <p className="caps flex items-center gap-2 text-ash">
+              <span className="text-terang">
+                <Icon nama="lokasi" />
+              </span>
+              Kendal, Indonesia
+            </p>
           </div>
-        </motion.div>
+        </div>
+
+        <div className="mt-10 lg:mt-0 lg:w-[clamp(12.5rem,17vw,15.5rem)]">
+          <div className="flex items-center gap-4 lg:mb-[clamp(1.5rem,9svh,6rem)]">
+            <span className="bulat">
+              <Bintang />
+            </span>
+            <p className="text-[0.9375rem] leading-snug">{profil.sekarang}</p>
+          </div>
+          <dl className="mt-8 grid grid-cols-3 gap-x-4 lg:block">
+            {angka.map(([nilai, label], index) => (
+              <div
+                key={label}
+                className={`flex flex-col-reverse justify-end gap-2 lg:flex-row-reverse lg:items-center lg:justify-end lg:gap-5 lg:py-4 ${
+                  index ? 'lg:border-t lg:border-abu' : ''
+                }`}
+              >
+                <dt className="caps text-ash">{label}</dt>
+                <dd className="tall text-[2.75rem] text-terang lg:w-[4.5rem] lg:flex-none">{nilai}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </div>
-      <picture>
-        <source media="(min-width: 1024px)" srcSet={profil.fotoLebar} />
-        <img
-          src={profil.fotoTinggi}
-          alt={`${profil.nama} standing with arms crossed in a navy Semarang State Polytechnic blazer`}
-          className="hero-photo"
-          fetchPriority="high"
-        />
-      </picture>
     </section>
   )
 }

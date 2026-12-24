@@ -1,11 +1,11 @@
 export const profil = {
   nama: 'Muhammad Rizha Afrendy',
-  fotoLebar: '/foto/hero-wide.webp',
-  fotoTinggi: '/foto/hero-tall.webp',
+  foto: '/foto/portrait.webp',
   cv: '/cv.pdf',
   judul: 'Electronics Engineering Technology Student',
   gpa: '3.38',
   gpaMaks: '4.00',
+  sekarang: 'Manufacturing Technician and owner of Crevotech',
   deskripsi:
     'Electronics engineering student with hands-on experience in robotics, embedded systems, industrial automation, and 3D mechanical design. Skilled in developing prototypes, supporting technical teams, and solving practical engineering problems.',
   email: 'frendynesc@gmail.com',
@@ -17,30 +17,35 @@ export const profil = {
 }
 
 export const keahlian = [
-  {
-    t: 'Embedded Systems & Microcontrollers',
-    d: 'Arduino, ESP8266, and ESP32 development for sensor integration, motor control, and PID/PD logic.',
-  },
-  {
-    t: 'PCB Design & Prototyping',
-    d: 'Single- and double-layer PCB design in EasyEDA and Proteus for functional robotics prototypes.',
-  },
-  {
-    t: '3D Mechanical Design',
-    d: 'Part, mechanism, robot chassis, and gripper modeling with SolidWorks and Mecagent.',
-  },
-  {
-    t: 'IoT & Web Development',
-    d: 'Device integration with Firebase and MQTT, plus local web development using Node.js and Laragon.',
-  },
-  {
-    t: 'Automation & PLC',
-    d: 'PLC programming fundamentals for industrial automation and manufacturing systems.',
-  },
-  {
-    t: 'Languages',
-    d: 'Indonesian (native) and English (working proficiency).',
-  },
+  'Arduino',
+  'ESP32',
+  'ESP8266',
+  'Sensor integration',
+  'Motor control',
+  'PID / PD',
+  'PCB design',
+  'EasyEDA',
+  'Proteus',
+  'SolidWorks',
+  'Mecagent',
+  '3D mechanical design',
+  'PLC',
+  'IoT',
+  'MQTT',
+  'Firebase',
+  'Node.js',
+  'Laragon',
+]
+
+export const bahasa = [
+  ['Indonesian', 'Native'],
+  ['English', 'Working proficiency'],
+]
+
+export const sertifikat = [
+  'Introduction to ISO 45001, Occupational Health and Safety Management',
+  'Introduction to New and Renewable Energy',
+  'Introduction to Electrical Safety (K2) and SMK2',
 ]
 
 export const proyek = [
@@ -91,55 +96,50 @@ export const proyek = [
 export const organisasi = [
   {
     t: 'KRAI Division Member',
+    ikon: 'kunci',
     w: 'December 2023 – July 2024',
-    bulan: 8,
     d: 'Worked on the KRAI robot chassis, conveyor and ball-launching systems, and pneumatic and electrical connections.',
   },
   {
     t: 'KRAI Division Lead',
+    ikon: 'bendera',
     w: 'August 2024 – July 2025',
-    bulan: 12,
     d: 'Led 16 mechanical and electrical team members in designing a national competition robot. Coordinated weekly research, tracked development milestones, and helped resolve technical challenges through team collaboration.',
   },
   {
     t: 'KRAI Division Research and Development',
+    ikon: 'riset',
     w: 'August 2025 – July 2026',
-    bulan: 12,
     d: 'Worked on the KRAI robot chassis, conveyor and ball-launching systems, and pneumatic and electrical connections.',
   },
 ]
 
 export const prestasi = [
   {
-    tahun: '2026',
     t: 'National Grant Recipient & PIMNAS Finalist',
     org: 'PKM-KI, national level',
     w: 'November 2026',
     d: 'Designed the electronic hardware system and 3D mechanical model for a project prototype selected for national funding and the PIMNAS competition.',
   },
   {
-    tahun: '2025',
     t: '1st Place, Robot Transporter Category',
     org: 'Elektro Expo, Semarang State Polytechnic',
     w: 'November 2025',
     d: 'Contributed to the robot chassis and gripper design for the competition.',
   },
   {
-    tahun: '2025',
     t: 'ABU Robocon Indonesia Finalist',
     org: 'BPTI',
     w: 'July 2025',
     d: 'Prepared and finalized the KRAI robot for the national competition.',
   },
   {
-    tahun: '2024',
     t: 'Top 6 Finalist, Hydrogen Motorcycle Design',
     org: 'PLN ICE, PLN Research and Development',
     w: 'September 2024',
     d: 'Designed the electrical and safety systems for a hydrogen motorcycle as part of the team proposal.',
   },
   {
-    tahun: '2024',
     t: 'ABU Robocon Indonesia Finalist',
     org: 'BPTI',
     w: 'July 2024',
@@ -159,18 +159,21 @@ export const pengalaman = [
   {
     t: 'Manufacturing Technician',
     org: 'Crevotech',
+    ikon: 'lengan',
     w: 'October 2024 – Present',
     d: 'Technician and owner of Crevotech, a service provider for manufacturing automation equipment, PLCs, microcontrollers, electrical installations, IoT, and robotics. Designed a 4-axis robotic arm trainer with a conveyor and object-detection sensors; developed an encoder-based linear pendulum system; and modeled an ultrasonic cleaning device in 3D.',
   },
   {
     t: 'Quality Control Intern',
     org: 'Kendal Regency Transportation Agency',
+    ikon: 'lampu',
     w: 'November 2022 – December 2022',
     d: 'Maintained and repaired public street lighting; managed inventory and performed quality checks on 50+ lighting components each month.',
   },
   {
     t: 'Quality Control Intern',
     org: 'Panasonic Manufacturing Indonesia',
+    ikon: 'periksa',
     w: 'August 2022 – October 2022',
     d: 'Inspected up to 2,000 supplier units per day and checked audio-department building control panels against operating standards.',
   },

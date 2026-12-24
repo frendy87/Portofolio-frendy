@@ -1,4 +1,5 @@
 import {
+  bahasa,
   keahlian,
   organisasi,
   pengalaman,
@@ -6,28 +7,44 @@ import {
   prestasi,
   profil,
   proyek,
+  sertifikat,
 } from './data.js'
 import Awards from './components/Awards.jsx'
+import Background from './components/Background.jsx'
 import Contact from './components/Contact.jsx'
-import Experience from './components/Experience.jsx'
 import Hero from './components/Hero.jsx'
 import Navbar from './components/Navbar.jsx'
 import Projects from './components/Projects.jsx'
-import Skills from './components/Skills.jsx'
 
 export default function App() {
   return (
     <>
       <Navbar nama={profil.nama} />
       <main>
-        <Hero profil={profil} />
+        <Hero
+          profil={profil}
+          angka={[
+            [profil.gpa, `GPA out of ${profil.gpaMaks}`],
+            [proyek.length, 'Engineering projects'],
+            [prestasi.length, 'Awards and finals'],
+          ]}
+        />
         <Projects items={proyek} />
-        <Experience items={pengalaman} organisasi={organisasi} />
-        <Awards items={prestasi} />
-        <Skills items={keahlian} pendidikan={pendidikan} profil={profil} />
+        <Background
+          profil={profil}
+          pendidikan={pendidikan}
+          keahlian={keahlian}
+          bahasa={bahasa}
+          pengalaman={pengalaman}
+        />
+        <Awards
+          items={prestasi}
+          organisasi={organisasi}
+          sertifikat={sertifikat}
+        />
         <Contact profil={profil} />
       </main>
-      <footer className="bg-ink py-7 text-sm text-ash">
+      <footer className="band py-6 text-sm text-ash">
         <p className="wrap">
           © {new Date().getFullYear()} {profil.nama}, {profil.jurusan} at{' '}
           {profil.kampus}

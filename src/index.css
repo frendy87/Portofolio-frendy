@@ -1,94 +1,108 @@
 @import "tailwindcss";
 
-/* Warna diambil dari foto: dinding, blazer, lambang Polines, dan beton. */
 @theme {
-  --color-wall: #c41825;
-  --color-ink: #120d0f;
-  --color-bone: #f6f3f1;
-  --color-concrete: #d9dde1;
-  --color-steel: #4c4f57;
-  --color-ash: #b9b0b2;
-  --color-navy: #14234a;
-  --color-gold: #f2c94c;
+  --color-bg: #0a0809;
+  --color-bone: #ece7e5;
+  --color-ash: #a8a0a0;
+  --color-merah: #c4161f;
+  --color-terang: #f0303b;
+  --color-garis: #3b1418;
+  --color-abu: #362f31;
   --font-sans: "Archivo", system-ui, sans-serif;
+  --font-tall: "League Gothic", "Arial Narrow", sans-serif;
+  --font-tangan: "Whisper", cursive;
+}
+
+:root {
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 4rem;
-  background: var(--color-ink);
+  scroll-padding-top: 4.5rem;
+  color-scheme: dark;
 }
 
 body {
   margin: 0;
-  background: var(--color-ink);
+  background: var(--color-bg) url("/foto/grain.webp");
   color: var(--color-bone);
   font-family: var(--font-sans);
-  font-size: 1.0625rem;
-  line-height: 1.6;
+  font-size: 1rem;
+  line-height: 1.55;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: var(--color-gold);
-  color: var(--color-ink);
+  background: var(--color-merah);
+  color: #fff;
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-gold);
-  outline-offset: 3px;
+  outline: 2px solid var(--color-terang);
+  outline-offset: 4px;
 }
 
-.on-light :focus-visible {
-  outline-color: var(--color-wall);
-}
+/* Di dalam layer supaya kelas Tailwind bisa menimpanya. */
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
 
-:root {
-  --gutter: clamp(1.25rem, 4vw, 3.5rem);
-  --isi: calc(min(100vw, 88rem) - 2 * var(--gutter));
-}
+  .band {
+    border-top: 1px solid var(--color-garis);
+  }
 
-.wrap {
-  width: 100%;
-  max-width: 88rem;
-  margin-inline: auto;
-  padding-inline: var(--gutter);
-}
+  .caps {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
 
-.band {
-  padding-block: clamp(4rem, 8vw, 7.5rem);
-}
+  .judul {
+    font-size: clamp(1.375rem, 2vw, 1.75rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
 
-/* Judul: Archivo lebar, seperti huruf yang dicat di dinding bengkel. */
-.title {
-  font-stretch: 112%;
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1;
-  text-wrap: balance;
-}
+  .subjudul {
+    color: var(--color-terang);
+    font-weight: 600;
+    text-transform: uppercase;
+  }
 
-.title-lg {
-  font-size: clamp(2.25rem, 5vw, 4rem);
-}
+  .tall {
+    font-family: var(--font-tall);
+    font-weight: 400;
+    line-height: 0.9;
+    text-transform: uppercase;
+  }
 
-.subtitle {
-  font-stretch: 106%;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  text-wrap: balance;
-}
+  .bulat {
+    display: grid;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border: 1px solid var(--color-merah);
+    border-radius: 50%;
+    background: var(--color-bg);
+  }
 
-.btn {
-  display: inline-flex;
-  min-height: 3.25rem;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem 1.5rem;
-  font-weight: 700;
-  transition: background-color 0.2s, color 0.2s;
+  .tautan .bulat {
+    transition: background-color 0.2s;
+  }
+
+  .tautan:hover .bulat {
+    background: var(--color-merah);
+  }
 }
 
 /* ---------- Hero ---------- */
@@ -97,64 +111,111 @@ body {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #c91926;
 }
 
-.hero-name {
-  font-size: min((100vw - 2 * var(--gutter)) / 6.4, 8rem);
-  line-height: 0.88;
+.hero-word {
+  position: absolute;
+  z-index: -2;
+  top: 4.75rem;
+  left: var(--gutter);
+  width: calc(100% - 2 * var(--gutter));
+  height: 50vw;
 }
 
-.hero-photo {
+.hero-foto {
   display: block;
-  width: 100%;
-  height: 30rem;
-  object-fit: cover;
-  object-position: 50% 32%;
-  mask-image: linear-gradient(transparent, #000 5rem);
+  width: auto;
+  max-width: none;
+  height: min(132vw, 56rem);
+  margin: 4.5rem auto 0;
+  translate: calc(50vw - 50%) 0;
 }
 
-@media (min-width: 640px) {
-  .hero-photo {
-    height: 44rem;
-  }
+.hero-isi {
+  position: relative;
+  margin-top: max(-36vw, -15rem);
+  padding-bottom: 3rem;
+}
+
+.hero-isi::before {
+  position: absolute;
+  z-index: -1;
+  inset: -5rem 0 0;
+  content: "";
+  background: linear-gradient(transparent, var(--color-bg) 13rem);
+}
+
+.hero-nama {
+  font-size: clamp(3.75rem, 19vw, 8rem);
 }
 
 @media (min-width: 1024px) {
-  /* Foto setinggi hero; sisi kanan badan sejajar dengan tepi kanan isi halaman.
-     Lebar badan sekitar 0,21 x tinggi foto, dan pusatnya di 65% lebar foto. */
   .hero {
-    --tinggi: max(40rem, min(100svh, 68rem));
-    height: var(--tinggi);
-    background: linear-gradient(#a5121d 80.4%, #57545a 80.4%);
+    height: max(41rem, min(100svh, 62rem));
   }
 
-  .hero-photo {
+  .hero-word {
+    left: max(var(--gutter), 50% - 44rem + var(--gutter));
+    width: min(100% - 2 * var(--gutter), 88rem - 2 * var(--gutter));
+    height: 62%;
+  }
+
+  .hero-foto {
     position: absolute;
-    top: 0;
-    left: calc(50% + var(--isi) / 2 - var(--tinggi) * 2.176);
     z-index: -1;
-    width: auto;
-    max-width: none;
+    bottom: 0;
+    left: 50%;
+    height: 89%;
+    margin: 0;
+    translate: -50% 0;
+  }
+
+  .hero-isi {
+    display: flex;
     height: 100%;
-    mask-image: none;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 0;
+    padding-bottom: 2.75rem;
   }
 
-  .hero-name {
-    font-size: min(
-      (var(--isi) - var(--tinggi) * 0.212 - 2.5rem) / 6.4,
-      16.5svh
-    );
+  /* Meredupkan huruf merah di belakang jabatan dan deskripsi, tetap di belakang foto. */
+  .hero-isi::before {
+    z-index: -2;
+    inset: auto 0 0;
+    height: 25rem;
+    background: linear-gradient(transparent, rgb(10 8 9 / 88%) 8rem, var(--color-bg) 13rem);
+  }
+
+  .hero-nama {
+    font-size: clamp(3.5rem, min(5.8vw, 11svh), 5.25rem);
   }
 }
 
-/* ---------- Kontak: dinding yang sama, tanpa orangnya ---------- */
+/* ---------- Proyek ---------- */
 
-.contact-wall {
-  background: #a9131f url("/foto/wall.webp") 0 100% / cover no-repeat;
+.bingkai {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 8 / 5;
+  border: 1px solid var(--color-abu);
+  background: #0f0c0d;
+  transition: border-color 0.25s;
 }
 
-/* ---------- Ilustrasi proyek ---------- */
+.bingkai::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    url("/foto/grain.webp"),
+    radial-gradient(95% 105% at 46% 42%, transparent 50%, rgb(4 2 3 / 60%));
+  pointer-events: none;
+}
+
+article:hover > .bingkai {
+  border-color: var(--color-merah);
+}
 
 .art {
   display: block;
@@ -166,50 +227,45 @@ body {
   font-family: var(--font-sans);
 }
 
-.steer {
-  width: 100%;
-  height: 2.75rem;
-  margin: 0;
-  background: transparent;
-  cursor: grab;
-  appearance: none;
+/* ---------- Panel merah: menyambung sampai tepi layar ---------- */
+
+.panel {
+  background:
+    url("/foto/grain.webp"),
+    linear-gradient(200deg, #a3121b, #6d0b12 70%);
 }
 
-.steer:active {
-  cursor: grabbing;
+@media (min-width: 1024px) {
+  .panel {
+    margin-inline-end: calc(-1 * max(var(--gutter), 50vw - 44rem + var(--gutter)));
+  }
 }
 
-.steer::-webkit-slider-runnable-track {
-  height: 4px;
-  background: var(--color-ink);
+/* ---------- Garis waktu ---------- */
+
+.waktu > li {
+  position: relative;
 }
 
-.steer::-moz-range-track {
-  height: 4px;
-  background: var(--color-ink);
+.waktu > li:not(:last-child)::before {
+  position: absolute;
+  top: 2.75rem;
+  bottom: 0;
+  left: calc(var(--kolom, 0rem) + 1.375rem);
+  width: 1px;
+  content: "";
+  background: var(--color-abu);
 }
 
-.steer::-webkit-slider-thumb {
-  width: 1.75rem;
-  height: 1.75rem;
-  margin-top: calc(2px - 0.875rem);
-  border: 5px solid var(--color-ink);
-  border-radius: 50%;
-  background: var(--color-wall);
-  appearance: none;
-}
-
-.steer::-moz-range-thumb {
-  width: 1.15rem;
-  height: 1.15rem;
-  border: 5px solid var(--color-ink);
-  border-radius: 50%;
-  background: var(--color-wall);
+@media (min-width: 640px) {
+  .waktu {
+    --kolom: 4.25rem;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .spin {
-    animation: spin 9s linear infinite;
+    animation: spin 14s linear infinite;
     transform-box: fill-box;
     transform-origin: center;
   }
@@ -226,13 +282,12 @@ body {
 
   .ping {
     animation: ping 2.8s ease-out infinite;
-    animation-delay: var(--wait, 0s);
     transform-box: fill-box;
     transform-origin: center;
   }
 
   .flicker {
-    animation: flicker 1.7s ease-in-out infinite alternate;
+    animation: flicker 1.9s ease-in-out infinite alternate;
     animation-delay: var(--wait, 0s);
     transform-box: fill-box;
     transform-origin: 50% 100%;
@@ -262,7 +317,7 @@ body {
 
 @keyframes ping {
   from {
-    opacity: 0.9;
+    opacity: 0.8;
     transform: scale(0.45);
   }
   to {

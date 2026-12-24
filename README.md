@@ -21,11 +21,9 @@ that file to update it.
 
 ### Hero photo
 
-The hero uses edited versions of `public/foto/frendy.jpeg` with the wall painted
-red: `hero-wide.webp` on desktop and `hero-tall.webp` on phones and tablets.
-`wall.webp` is the same wall without the figure, used behind the contact section.
-To change the portrait, replace both hero files and keep the figure in the same
-position, because the name is laid out around it.
+`public/foto/portrait.webp` is a dark cut-out made from `public/foto/frendy.jpeg`,
+with a transparent background. To change it, use another transparent WebP or PNG
+of the same proportions (972 x 1320) with the head near the top.
 
 ### Add project photos
 
